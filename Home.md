@@ -1,4 +1,4 @@
-`https://github.com/PorticoEstate/PorticoEstate/blob/fdd64254d6f64b582b1412c909eececaccdb499d/Roadmap`[Roadmap](https://github.com/PorticoEstate/PorticoEstate/blob/fdd64254d6f64b582b1412c909eececaccdb499d/Roadmap)
+![Roadmap utvikling png](https://github.com/PorticoEstate/PorticoEstate/assets/142302189/53c2c5b1-8dba-4ea1-b58e-bdd429904f77)
 
 ## # Utviklerteamet
 
