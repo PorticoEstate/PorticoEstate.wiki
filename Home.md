@@ -13,12 +13,18 @@ Ansatt: Bergen Kommune
 
 ## Henning
 **Rolle:** Systemutvikler
-Ansatt: Grenesnitt
+**Ansatt:** Grenesnitt
+
+## Sverre
+**Rolle:** Prosjektleder
+**Ansvar:** Konsulenter fra Solve og Grensesnitt
+**Ansatt:** Solve
+
 
 ## Kenneth
-Rolle:
+**Rolle:** 
 **Ansvar:** Styleguide
-Ansatt: Solve
+**Ansatt:** Solve
 
 ## Ragnar
 **Rolle:** QC Kvalitetskontroll
