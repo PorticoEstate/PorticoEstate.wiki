@@ -1,30 +1,34 @@
 ![Roadmap utvikling png](https://github.com/PorticoEstate/PorticoEstate/assets/142302189/b4a24110-e549-49b9-8451-c4a1615b107e)
 
-## # Utviklerteamet
+# Utviklingsteam
 
-### Sigurd
-**Rolle:** Teknisk leder (Tech lead)
-**Ansvar:** 
+## Sigurd
+**Rolle:** Systemarkitekt
+**Ansvar:** Kode
 Ansatt: Bergen Kommune
 
-### Vegar
-**Rolle:**
-**Ansvar: **
+## Vegar
+**Rolle:** Systemutvikler
+**Ansatt:** Grenesnitt
 
-### Henning
-**Rolle: **
-**Ansvar:**
+## Henning
+**Rolle:** Systemutvikler
 Ansatt: Grenesnitt
 
-### Kenneth
+## Kenneth
 Rolle:
-Ansvar
+**Ansvar:** Styleguide
 Ansatt: Solve
 
+## Ragnar
+**Rolle:** QC Kvalitetskontroll
+**Ansvar:** Testing
+**Ansatt:** Bergen kommune
 
-Ragnar
-Ansvar: 
 
-**Arild Rosnes**
-Ansvar: Scrum faselitator og brukerkartlegging
+## Arild 
+**Rolle:** UX-designer og Scrum master
+**Ansvar:** Design og utviklingskoordinator
+**Ansatt:** Stavanger kommune
+
 
