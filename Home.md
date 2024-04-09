@@ -1,4 +1,4 @@
-![Roadmap utvikling png](https://github.com/PorticoEstate/PorticoEstate/assets/142302189/53c2c5b1-8dba-4ea1-b58e-bdd429904f77)
+![Roadmap utvikling png](https://github.com/PorticoEstate/PorticoEstate/assets/142302189/b4a24110-e549-49b9-8451-c4a1615b107e)
 
 ## # Utviklerteamet
 
