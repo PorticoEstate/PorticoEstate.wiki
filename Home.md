@@ -1,40 +1,33 @@
-![Roadmap utvikling png](https://github.com/PorticoEstate/PorticoEstate/assets/142302189/b4a24110-e549-49b9-8451-c4a1615b107e)
+# 📌 **Aktiv kommune – dokumentasjon**  
 
-# Utviklingsteam
+Velkommen til dokumentasjonen for Aktiv kommune. Her finner du informasjon om systemets **moduler**, **funksjoner** og **tilgangsnivåer**.  
 
-## Sigurd
-**Rolle:** Systemarkitekt
-**Ansvar:** Kode
-Ansatt: Bergen Kommune
+📖 **Bruk denne dokumentasjonen som et oppslagsverk for:**  
+- **Innbyggere og delegater** – Hvordan finne og bestille lokaler, samt administrere organisasjoner.  
+- **Saksbehandlere og administratorer** – Behandle søknader, forvalte organisasjoner og ressurser.  
+- **Systemadministratorer** – Konfigurere roller, tilgang og systeminnstillinger.  
 
-## Vegar
-**Rolle:** Systemutvikler
-**Ansatt:** Grenesnitt
+---
 
-## Henning
-**Rolle:** Systemutvikler
-**Ansatt:** Grenesnitt
+## 🟢 **Innbyggerportalen**  
+🔎 [[Bestilling og booking](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
+🏢 [[Organisasjoner og administrasjon](https://chatgpt.com/c/wiki/Organisasjoner-Administrasjon)](wiki/Organisasjoner-Administrasjon)  
 
-## Sverre
-**Rolle:** Prosjektleder
-**Ansvar:** Konsulenter fra Solve og Grensesnitt
-**Ansatt:** Solve
+---
 
+## 🟠 **Administrasjonspanelet**  
+🏢 [[Organisasjonsforvaltning](https://chatgpt.com/c/wiki/Organisasjonsforvaltning)](wiki/Organisasjonsforvaltning)  
+📑 [[Søknadsbehandling](https://chatgpt.com/c/wiki/S%C3%B8knadsbehandling)](wiki/Søknadsbehandling)  
+🏗 [[Ressursforvaltning](https://chatgpt.com/c/wiki/Ressursforvaltning)](wiki/Ressursforvaltning)  
 
-## Kenneth
-**Rolle:** 
-**Ansvar:** Styleguide
-**Ansatt:** Solve
+---
 
-## Ragnar
-**Rolle:** QC Kvalitetskontroll
-**Ansvar:** Testing
-**Ansatt:** Bergen kommune
+## 🔵 **Systemadministrasjon**  
+⚙️ [[Tilgang og roller](https://chatgpt.com/c/wiki/Tilgang-Roller)](wiki/Tilgang-Roller)  
+🔄 [[Systemkonfigurasjon](https://chatgpt.com/c/wiki/Systemkonfigurasjon)](wiki/Systemkonfigurasjon)  
 
 
-## Arild 
-**Rolle:** UX-designer og Scrum master
-**Ansvar:** Design og utviklingskoordinator
-**Ansatt:** Stavanger kommune
+
+
 
 
