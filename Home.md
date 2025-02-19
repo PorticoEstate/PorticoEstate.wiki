@@ -11,7 +11,7 @@ Velkommen til dokumentasjonen for Aktiv kommune. Her finner du informasjon om sy
 
 ## 🟢 **Innbyggerportalen**  
 🔎 [[Bookingportal](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
-🏢 [[Organisasjonsportal](https://chatgpt.com/c/wiki/Organisasjoner-Administrasjon)](wiki/Organisasjoner-Administrasjon)  
+🏢 [[Organisasjonsportal](https://github.com/PorticoEstate/PorticoEstate/wiki/Organisasjonsmodul)  
 
 ---
 
