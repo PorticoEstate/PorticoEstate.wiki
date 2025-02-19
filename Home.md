@@ -10,15 +10,15 @@ Velkommen til dokumentasjonen for Aktiv kommune. Her finner du informasjon om sy
 ---
 
 ## 🟢 **Innbyggerportalen**  
-🔎 [[Bookingportal](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
-🏢 [[Organisasjonsportal](https://github.com/PorticoEstate/PorticoEstate/wiki/Organisasjonsmodul)  
+🔎 [[Bookingmodul](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
+🏢 [[Organisasjonsmodul](https://github.com/PorticoEstate/PorticoEstate/wiki/Organisasjonsmodul)  
 
 ---
 
 ## 🟠 **Administrasjonspanelet**  
-🏢 [[Organisasjonsforvaltning](https://chatgpt.com/c/wiki/Organisasjonsforvaltning)](wiki/Organisasjonsforvaltning)  
-📑 [[Søknadsbehandling](https://chatgpt.com/c/wiki/S%C3%B8knadsbehandling)](wiki/Søknadsbehandling)  
-🏗 [[Ressursforvaltning](https://chatgpt.com/c/wiki/Ressursforvaltning)](wiki/Ressursforvaltning)  
+🏢 [[Organisasjonsforvaltningmodul](https://chatgpt.com/c/wiki/Organisasjonsforvaltning)](wiki/Organisasjonsforvaltning)  
+📑 [[Søknadsbehandlingsmodul](https://chatgpt.com/c/wiki/S%C3%B8knadsbehandling)](wiki/Søknadsbehandling)  
+🏗 [[Ressursforvaltningsmodul](https://chatgpt.com/c/wiki/Ressursforvaltning)](wiki/Ressursforvaltning)  
 
 ---
 
