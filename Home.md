@@ -10,8 +10,8 @@ Velkommen til dokumentasjonen for Aktiv kommune. Her finner du informasjon om sy
 ---
 
 ## 🟢 **Innbyggerportalen**  
-🔎 [[Bestilling og booking](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
-🏢 [[Organisasjoner og administrasjon](https://chatgpt.com/c/wiki/Organisasjoner-Administrasjon)](wiki/Organisasjoner-Administrasjon)  
+🔎 [[Bookingportal](https://chatgpt.com/c/wiki/Bestilling-Booking)](wiki/Bestilling-Booking)  
+🏢 [[Organisasjonsportal](https://chatgpt.com/c/wiki/Organisasjoner-Administrasjon)](wiki/Organisasjoner-Administrasjon)  
 
 ---
 
